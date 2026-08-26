@@ -1,0 +1,482 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "hire": "Contratarme"
+  },
+  "footer": {
+    "tagline": "Desarrollador Full-Stack & Tecnólogo Creativo construyendo productos digitales rápidos, hermosos y con propósito.",
+    "navigation": "Navegación",
+    "contact": "Ponte en Contacto",
+    "location": "Los Ángeles, CA",
+    "availability": "Abierto a proyectos freelance y roles a tiempo completo",
+    "copyright": "© 2024 {name}. Todos los derechos reservados.",
+    "madeWith": "Hecho con",
+    "madeWithSuffix": "en Los Ángeles"
+  },
+  "hero": {
+    "badge": {
+      "topRated": "Diseñador y desarrollador de primera categoría"
+    },
+    "cta": {
+      "primary": "Ver mi trabajo",
+      "secondary": "Ponte en contacto"
+    },
+    "headline1": "Diseño moderno se encuentra con código limpio",
+    "headline2": "Diseñador y Desarrollador creando experiencias digitales",
+    "statusCard": {
+      "available": "Disponible para trabajar",
+      "location": "Remoto"
+    },
+    "subheadline": "Construyo productos hermosos y funcionales que resuelven problemas reales."
+  },
+  "home": {
+    "hero": {
+      "heading": "Creando experiencias digitales que dejan huella.",
+      "body": "Hola, soy Alex Rivera — un Desarrollador Full-Stack & Tecnólogo Creativo que convierte ideas complejas en productos rápidos, hermosos y con propósito. Trabajo en la intersección entre ingeniería limpia y diseño audaz.",
+      "cta": "Explora Mi Trabajo"
+    },
+    "featured": {
+      "heading": "Trabajo Seleccionado",
+      "body": "Una mirada curada a proyectos de los que estoy orgulloso — desde productos de cero a lanzamiento hasta rediseños de sistemas de diseño.",
+      "cta": "Ver Todos los Proyectos"
+    },
+    "skills": {
+      "heading": "Tecnologías con las que Trabajo",
+      "body": "Mi stack abarca todo el ciclo de vida del producto — desde UI pixel-perfect hasta infraestructura backend escalable."
+    },
+    "cta": {
+      "heading": "Construyamos algo que valga la pena recordar.",
+      "body": "Ya sea que tengas una idea de producto, un equipo que necesita una mano extra, o un diseño que necesita ingeniería — estoy abierto a la conversación.",
+      "button": "Ponte en Contacto"
+    }
+  },
+  "projects": {
+    "hero": {
+      "heading": "Todos los Proyectos",
+      "body": "Una colección curada de trabajo que abarca aplicaciones web, sistemas de diseño y experimentos creativos. Cada proyecto está construido con intención — código limpio, UX reflexiva y un enfoque implacable en la calidad."
+    },
+    "grid": {
+      "heading": "Trabajo del que Estoy Orgulloso",
+      "body": "Desde proyectos secundarios en solitario hasta aplicaciones en producción que sirven a miles de usuarios — aquí está lo que he lanzado."
+    },
+    "cta": {
+      "heading": "¿Tienes un proyecto en mente?",
+      "body": "Siempre estoy abierto a colaboraciones interesantes, trabajo freelance, o simplemente una buena conversación sobre ideas. Construyamos algo que valga la pena lanzar.",
+      "button": "Ponte en contacto"
+    },
+    "ctaButton": "Iniciar un proyecto",
+    "ctaEyebrow": "Trabajemos juntos",
+    "ctaSubtitle": "¿Tienes una idea? Hagámosla realidad.",
+    "ctaTitle": "¿Listo para crear algo extraordinario?",
+    "empty": "Sin proyectos aún. Vuelve pronto.",
+    "eyebrow": "Trabajo destacado",
+    "featured": "Destacado",
+    "heading": "Proyectos seleccionados",
+    "heroSubtitle": "Una colección de trabajo reciente en diseño y desarrollo.",
+    "heroTitle": "Mi trabajo",
+    "viewAll": "Ver todos los proyectos",
+    "viewLive": "Ver en vivo",
+    "viewOnGithub": "Ver en GitHub"
+  },
+  "about": {
+    "hero": {
+      "heading": "La persona detrás de los píxeles.",
+      "body": "Soy un desarrollador full-stack y tecnólogo creativo que cree que el gran software es tanto sobre la experiencia como sobre la función. Construyo cosas que son rápidas, hermosas y duraderas.",
+      "cta": "Ver mi trabajo"
+    },
+    "bio": {
+      "heading": "Quién soy",
+      "body": "Soy Alex Rivera — un desarrollador con 6+ años de experiencia transformando problemas complejos en productos digitales elegantes. Comencé obsesionándome con las animaciones CSS a las 2 a.m. y nunca realmente paré. Hoy trabajo en la intersección de la ingeniería y el diseño, creando interfaces que se sienten tan bien como funcionan. Cuando no estoy haciendo commits, estoy caminando en algún lugar sin señal, leyendo sobre diseño tipográfico o experimentando con arte generativo. Estoy basado en Los Ángeles y abierto a colaboraciones remotas en todo el mundo."
+    },
+    "experience": {
+      "heading": "Dónde he estado",
+      "body": "Una línea de tiempo de los roles y proyectos que moldearon cómo pienso, construyo y colaboro."
+    },
+    "skills": {
+      "heading": "Con qué trabajo",
+      "body": "Mi stack es opinado pero pragmático — elijo la herramienta correcta, no solo la de moda."
+    },
+    "cta": {
+      "heading": "Construyamos algo que valga la pena recordar.",
+      "body": "Actualmente estoy abierto a roles de IC senior y de liderazgo, así como a proyectos freelance seleccionados. Si tienes algo interesante en mente, me encantaría saberlo.",
+      "button": "Ponte en contacto"
+    },
+    "avatarAlt": "Foto de perfil",
+    "bio1": "Soy diseñador y desarrollador apasionado por crear experiencias digitales que combinen estética con funcionalidad.",
+    "bio2": "Con enfoque en diseño web moderno y desarrollo centrado en el usuario, creo soluciones que resuelven problemas reales.",
+    "bio3": "Creo que el gran diseño es invisible — funciona sin problemas y deleita a los usuarios sin que lo piensen.",
+    "bio4": "Cuando no estoy diseñando, me encontrarás explorando nuevas herramientas, contribuyendo a código abierto o escribiendo sobre sistemas de diseño.",
+    "bioAccent": "Construyamos algo extraordinario juntos.",
+    "bioHeading": "Sobre mí",
+    "ctaEyebrow": "¿Listo para colaborar?",
+    "ctaHeading": "Trabajemos juntos",
+    "ctaPrimary": "Iniciar un proyecto",
+    "ctaSecondary": "Ponte en contacto",
+    "ctaSub": "Siempre estoy abierto a proyectos interesantes y asociaciones creativas.",
+    "expHeading": "Experiencia",
+    "expSub": "5+ años construyendo productos digitales",
+    "eyebrow": "Sobre",
+    "heroHeading": "Diseñador y Desarrollador",
+    "heroSub": "Creando experiencias web modernas y accesibles con código y diseño",
+    "skillsHeading": "Habilidades y Herramientas",
+    "skillsSub": "Competente en diseño y desarrollo en el stack web moderno",
+    "yearsBadge": "5+",
+    "yearsBadgeSub": "Años de experiencia"
+  },
+  "contact": {
+    "hero": {
+      "heading": "Construyamos Algo Juntos",
+      "body": "Ya sea que tengas un proyecto en mente, un puesto que llenar, o simplemente quieras saludar — mi bandeja de entrada siempre está abierta. Normalmente respondo dentro de 24 horas.",
+      "subtitle": "¿Tienes una pregunta o listo para comenzar un proyecto? Me encantaría saber de ti.",
+      "title": "Ponte en contacto"
+    },
+    "form": {
+      "heading": "Envíame un Mensaje",
+      "body": "Completa el formulario a continuación y te responderé lo antes posible. Todos los campos marcados con un asterisco son obligatorios.",
+      "button": "Enviar Mensaje",
+      "success": "¡Mensaje enviado! Te responderé dentro de 24 horas.",
+      "namePlaceholder": "Tu nombre completo",
+      "emailPlaceholder": "tu@email.com",
+      "subjectPlaceholder": "p. ej. Consulta de Freelance, Colaboración, Oportunidad de Trabajo",
+      "messagePlaceholder": "Cuéntame sobre tu proyecto, cronograma y detalles relevantes...",
+      "errorEmail": "Por favor ingresa una dirección de correo válida",
+      "errorMessage": "El mensaje debe tener al menos 10 caracteres",
+      "errorName": "El nombre es obligatorio",
+      "labelEmail": "Correo Electrónico",
+      "labelMessage": "Mensaje",
+      "labelName": "Nombre",
+      "placeholderEmail": "tu@ejemplo.com",
+      "placeholderMessage": "Cuéntame sobre tu proyecto...",
+      "placeholderName": "Tu nombre",
+      "sending": "Enviando...",
+      "submit": "Enviar mensaje"
+    },
+    "social": {
+      "heading": "Encuéntrame en Línea",
+      "body": "¿Prefieres otro canal? Comunícate donde te sientas más cómodo. Estoy activo en GitHub diariamente y reviso LinkedIn y Twitter durante la semana.",
+      "copyEmail": "Copiar Dirección de Correo",
+      "copied": "¡Copiado!"
+    },
+    "availability": {
+      "detail": "Disponible para oportunidades de freelance y tiempo completo",
+      "responseTime": "Normalmente respondo dentro de 24 horas",
+      "status": "Abierto a trabajar"
+    },
+    "badge": "Conectemos",
+    "note": {
+      "body": "Leo cada mensaje y te responderé lo antes posible.",
+      "heading": "Gracias por comunicarte"
+    }
+  },
+  "cta": {
+    "body": "¿Tienes un proyecto en mente? Discutamos cómo puedo ayudarte a hacer realidad tu visión.",
+    "button": {
+      "email": "Envíame un correo",
+      "primary": "Iniciar proyecto"
+    },
+    "eyebrow": "Próximos pasos",
+    "heading": "¿Listo para crear algo extraordinario?"
+  },
+  "services": {
+    "eyebrow": "Qué hago",
+    "heading": "Servicios",
+    "subheading": "Ofrezco una variedad de servicios para ayudarte a hacer realidad tu visión."
+  },
+  "testimonials": {
+    "eyebrow": "Palabras amables",
+    "heading": "Testimonios"
+  },
+  "featured-projects": [
+    {
+      "title": "Luminary",
+      "description": "AI-powered content scheduling SaaS. Built the full-stack MVP in Next.js 14 with real-time collaboration, cutting editorial workflow time by 40%.",
+      "tags": "Next.js · TypeScript · Supabase · OpenAI"
+    },
+    {
+      "title": "Orbit Design System",
+      "description": "Component library adopted by three product teams, covering 80+ accessible, dark-mode-ready React components documented in Storybook.",
+      "tags": "React · Radix UI · Tailwind CSS · Figma"
+    },
+    {
+      "title": "Pulse Dashboard",
+      "description": "Real-time analytics platform for e-commerce brands, processing 2M+ daily events with sub-200ms query response.",
+      "tags": "React · Node.js · PostgreSQL · WebSockets"
+    },
+    {
+      "title": "Terrain",
+      "description": "Immersive 3D portfolio template for architects, featuring WebGL terrain rendering and scroll-driven camera paths.",
+      "tags": "Three.js · GLSL · GSAP · Vercel"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": "React · Next.js 14 · TypeScript · Tailwind CSS · Framer Motion"
+    },
+    {
+      "category": "Backend",
+      "items": "Node.js · Express · Prisma · PostgreSQL · Redis"
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": "Vercel · AWS (EC2, S3, Lambda) · Docker · GitHub Actions"
+    },
+    {
+      "category": "Design & Prototyping",
+      "items": "Figma · Adobe Illustrator · Storybook · Radix UI"
+    },
+    {
+      "category": "AI & Data",
+      "items": "OpenAI API · LangChain · Python · Pandas · Hugging Face"
+    },
+    {
+      "category": "Testing & Quality",
+      "items": "Vitest · Playwright · ESLint · Prettier · Lighthouse CI"
+    }
+  ],
+  "project-filters": [
+    "All",
+    "Web Development",
+    "UI/UX Design",
+    "Full-Stack",
+    "Open Source",
+    "Mobile",
+    "API & Backend"
+  ],
+  "projects-grid": [
+    {
+      "title": "Luminary",
+      "description": "A real-time collaborative mood-board app built with Next.js, WebSockets, and Supabase. Lets design teams pin references, annotate, and vote — all without a page refresh.",
+      "tags": [
+        "Full-Stack",
+        "Next.js",
+        "Supabase",
+        "WebSockets"
+      ],
+      "category": "Full-Stack"
+    },
+    {
+      "title": "Orbit Design System",
+      "description": "A component library of 60+ accessible React components with Storybook docs, dark/light theming, and a Figma token pipeline. Used across three internal products.",
+      "tags": [
+        "UI/UX Design",
+        "React",
+        "TypeScript",
+        "Storybook"
+      ],
+      "category": "UI/UX Design"
+    },
+    {
+      "title": "Codebase.ai",
+      "description": "An AI-powered code-review assistant that integrates with GitHub PRs, flags anti-patterns, and suggests refactors using GPT-4. Reduced review turnaround by 40% in beta.",
+      "tags": [
+        "Full-Stack",
+        "AI/ML",
+        "GitHub API",
+        "Python"
+      ],
+      "category": "Full-Stack"
+    },
+    {
+      "title": "Pulse Analytics Dashboard",
+      "description": "A SaaS metrics dashboard for indie makers tracking MRR, churn, and activation funnels. Built with Next.js 14 App Router, Prisma, and Recharts.",
+      "tags": [
+        "Web Development",
+        "Full-Stack",
+        "SaaS",
+        "Data Viz"
+      ],
+      "category": "Web Development"
+    },
+    {
+      "title": "Nomad",
+      "description": "A mobile-first travel itinerary planner with offline support, map integration, and collaborative trip sharing. Built with React Native and Expo.",
+      "tags": [
+        "Mobile",
+        "React Native",
+        "Maps API",
+        "Offline-First"
+      ],
+      "category": "Mobile"
+    },
+    {
+      "title": "Spectral UI",
+      "description": "An open-source Tailwind CSS component kit with 40+ dark-mode-first components, copy-paste ready and fully typed. 1.2k GitHub stars.",
+      "tags": [
+        "Open Source",
+        "Tailwind CSS",
+        "TypeScript",
+        "UI/UX Design"
+      ],
+      "category": "Open Source"
+    },
+    {
+      "title": "Relay API Gateway",
+      "description": "A lightweight Node.js API gateway with rate limiting, JWT auth middleware, and request logging. Deployed on Railway with zero-downtime deploys.",
+      "tags": [
+        "API & Backend",
+        "Node.js",
+        "TypeScript",
+        "DevOps"
+      ],
+      "category": "API & Backend"
+    },
+    {
+      "title": "Folio CMS",
+      "description": "A headless CMS built for creative portfolios, with a drag-and-drop page builder, image optimization pipeline, and Markdown support.",
+      "tags": [
+        "Full-Stack",
+        "CMS",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "category": "Full-Stack"
+    },
+    {
+      "title": "Threadline",
+      "description": "A Twitter/X thread composer with AI-assisted hook generation, scheduling, and engagement analytics. Grew to 800 active users in 3 months post-launch.",
+      "tags": [
+        "Web Development",
+        "AI/ML",
+        "SaaS",
+        "Full-Stack"
+      ],
+      "category": "Web Development"
+    }
+  ],
+  "bio": [
+    "6+ years building production web applications",
+    "Fluent in both design systems and distributed backends",
+    "Contributor to open-source tooling with 1,400+ GitHub stars",
+    "Speaker at JSConf EU 2023 — 'Animating at 60fps Without Compromise'",
+    "Comfortable leading projects from wireframe to deployment"
+  ],
+  "experience": [
+    {
+      "role": "Senior Frontend Engineer",
+      "company": "Vercel",
+      "period": "2023–Present",
+      "description": "Leading UI performance initiatives across the dashboard product; reduced LCP by 38% across core pages. Mentoring a team of four engineers on design-system adoption."
+    },
+    {
+      "role": "Full-Stack Developer",
+      "company": "Pitch",
+      "period": "2021–2023",
+      "description": "Built real-time collaborative editing features used by 200,000+ teams. Owned the slide renderer pipeline from WebGL prototype to production React component."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "SumUp",
+      "period": "2019–2021",
+      "description": "Developed merchant-facing analytics dashboards processing €2B+ in annual transactions. Introduced component-driven architecture that cut design-to-code handoff time by half."
+    },
+    {
+      "role": "Frontend Developer (Contract)",
+      "company": "Freelance",
+      "period": "2017–2019",
+      "description": "Delivered 20+ client projects spanning e-commerce, SaaS, and editorial sites. Clients included early-stage startups and established media brands across Europe."
+    },
+    {
+      "role": "B.Sc. Computer Science",
+      "company": "Technical University of Berlin",
+      "period": "2014–2018",
+      "description": "Graduated with distinction. Thesis on adaptive UI rendering for low-bandwidth environments."
+    }
+  ],
+  "skills-detailed": [
+    {
+      "category": "Languages",
+      "items": "TypeScript, JavaScript (ES2024), Python, Rust (learning)"
+    },
+    {
+      "category": "Frontend",
+      "items": "React 18, Next.js 14 App Router, Svelte, Framer Motion, Three.js"
+    },
+    {
+      "category": "Styling",
+      "items": "Tailwind CSS, CSS Modules, Radix UI, shadcn/ui, Storybook"
+    },
+    {
+      "category": "Backend",
+      "items": "Node.js, tRPC, GraphQL, REST, Prisma, PostgreSQL, Redis"
+    },
+    {
+      "category": "Infrastructure",
+      "items": "Vercel, AWS (EC2, S3, Lambda), Docker, GitHub Actions CI/CD"
+    },
+    {
+      "category": "Design & Prototyping",
+      "items": "Figma, FigJam, Adobe Illustrator, Rive"
+    },
+    {
+      "category": "Testing",
+      "items": "Vitest, Playwright, Testing Library, Chromatic visual regression"
+    },
+    {
+      "category": "Soft Skills",
+      "items": "Technical writing, async-first communication, design critique, mentorship"
+    }
+  ],
+  "contact-form": [
+    {
+      "label": "Name",
+      "placeholder": "Your full name or the name you'd like me to use",
+      "required": true
+    },
+    {
+      "label": "Email",
+      "placeholder": "A valid address so I can reply to you directly",
+      "required": true
+    },
+    {
+      "label": "Subject",
+      "placeholder": "e.g. Freelance Inquiry, Collaboration, Job Opportunity",
+      "required": false
+    },
+    {
+      "label": "Message",
+      "placeholder": "Tell me about your project, timeline, and any relevant details",
+      "required": true
+    },
+    {
+      "label": "Send Message",
+      "placeholder": "",
+      "required": false
+    }
+  ],
+  "social-links": [
+    {
+      "platform": "GitHub",
+      "handle": "github.com/alexmorgan",
+      "url": "https://github.com/alexmorgan",
+      "description": "Browse my open-source projects, contributions, and code"
+    },
+    {
+      "platform": "LinkedIn",
+      "handle": "linkedin.com/in/alexmorgandev",
+      "url": "https://linkedin.com/in/alexmorgandev",
+      "description": "Connect professionally and view my full work history"
+    },
+    {
+      "platform": "Twitter / X",
+      "handle": "@alexmorgandev",
+      "url": "https://twitter.com/alexmorgandev",
+      "description": "Quick thoughts on dev, design, and the web"
+    },
+    {
+      "platform": "Dribbble",
+      "handle": "dribbble.com/alexmorgandev",
+      "url": "https://dribbble.com/alexmorgandev",
+      "description": "UI explorations, design experiments, and visual work"
+    },
+    {
+      "platform": "Email",
+      "handle": "hello@alexmorgandev.com",
+      "url": "mailto:hello@alexmorgandev.com",
+      "description": "The most direct way to reach me for serious inquiries"
+    }
+  ]
+}
